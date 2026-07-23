@@ -4,9 +4,9 @@
 
 ---
 
-## What is CS26?
+## What is HK26?
 
-CS26 is an open collection of security tools built for **cyber enthusiasts who want to understand both sides of the attack surface** — how systems are broken, and how they are defended.
+HK26 is an open collection of security tools built for **cyber enthusiasts who want to understand both sides of the attack surface** — how systems are broken, and how they are defended.
 
 Every tool in this repository is designed with a dual purpose:
 - **Offensive** — understand how real-world attacks are executed
