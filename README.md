@@ -1,4 +1,4 @@
-# CS26 — Offensive & Defensive Security Toolkit
+# HK26 — Offensive & Defensive Security Toolkit
 
 > **By SNXXIII** | For ethical hackers, pentesters, and cyber enthusiasts
 
