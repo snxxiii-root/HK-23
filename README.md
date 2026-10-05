@@ -1,4 +1,4 @@
-# HK26 — Offensive & Defensive Security Toolkit
+# HK23 — Offensive & Defensive Security Toolkit
 
 > **By SNXXIII** | For ethical hackers, pentesters, and cyber enthusiasts
 
@@ -6,7 +6,7 @@
 
 ## What is HK26?
 
-HK26 is an open collection of security tools built for **cyber enthusiasts who want to understand both sides of the attack surface** — how systems are broken, and how they are defended.
+HK23 is an open collection of security tools built for **cyber enthusiasts who want to understand both sides of the attack surface** — how systems are broken, and how they are defended.
 
 Every tool in this repository is designed with a dual purpose:
 - **Offensive** — understand how real-world attacks are executed
